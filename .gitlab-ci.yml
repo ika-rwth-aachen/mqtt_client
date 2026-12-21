@@ -11,7 +11,7 @@ docker-ros:
   variables:
     PLATFORM: amd64,arm64
     TARGET: dev,run
-    BASE_IMAGE: rwthika/ros2:jazzy
+    BASE_IMAGE: rwthika/ros2:jazzy-ros-base-v26.11b
     COMMAND: ros2 launch mqtt_client standalone.launch.xml
     RMW_IMPLEMENTATION: rmw_zenoh_cpp
     ENABLE_RECURSIVE_VCS_IMPORT: false

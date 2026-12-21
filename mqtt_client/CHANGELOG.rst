@@ -2,6 +2,14 @@
 Changelog for package mqtt_client
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.5.3 (2026-12-21)
+------------------
+* Merge pull request `#109 <https://github.com/ika-rwth-aachen/mqtt_client/issues/109>`_ from ika-rwth-aachen/update-jazzy-base-image
+  Update ROS2 Jazzy base image and Helm chart version
+* Merge pull request `#108 <https://github.com/ika-rwth-aachen/mqtt_client/issues/108>`_ from ika-rwth-aachen/add-helm-oci-workflow
+  Add Helm chart and OCI workflow
+* Contributors: Lukas Zanger
+
 2.5.2 (2026-10-31)
 ------------------
 * Fix ROS-to-MQTT JSON decoding of message constants (`#106 <https://github.com/ika-rwth-aachen/mqtt_client/issues/106>`_)
