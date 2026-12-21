@@ -1,6 +1,6 @@
 openadservice:
   name: mqtt-client
-  image: ghcr.io/ika-rwth-aachen/mqtt_client:v2.5.2
+  image: ghcr.io/ika-rwth-aachen/mqtt_client:jazzy-v2.5.3
   env:
     # --- name ------
     NAMESPACE: /
